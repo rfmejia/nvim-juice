@@ -5,7 +5,7 @@ local function _1_()
   vim.api.nvim_create_augroup("highlight-group", {})
   --[[ "highlight yanked text" ]]
   local function _2_()
-    return vim.hl.on_yank({timeout = 200, on_visual = false})
+    return vim.hl.hl_op({timeout = 200, on_visual = false})
   end
   vim.api.nvim_create_autocmd("TextYankPost", {group = "highlight-group", pattern = "*", callback = _2_})
   --[[ "highlight TODO, FIXME and Note: keywords" ]]

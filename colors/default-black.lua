@@ -6,7 +6,7 @@ local colors = autoload("juice.colors")
 --[[ "Set italic in graphical terminals" ]]
 local in_gui_3f = (vim.env.WAYLAND_DISPLAY ~= nil)
 local base = {StatusLineError = {fg = "DarkRed"}, StatusLineInfo = {fg = "DarkCyan"}, StatusLineWarn = {fg = "DarkYellow"}, Title = {fg = "DarkCyan", bold = true}}
-local flags = {Todo = "bold", Comment = "italic", DiagnosticVirtualTextError = {"bold", "italic"}, DiagnosticVirtualTextHint = "italic", DiagnosticVirtualTextInfo = "italic", DiagnosticVirtualTextOk = "italic", DiagnosticVirtualTextWarn = "italic", LspInlayHint = "italic"}
+local flags = {Todo = "bold", Comment = "italic", DiagnosticError = {"bold", "italic"}, DiagnosticHint = "italic", DiagnosticInfo = "italic", DiagnosticOk = "italic", DiagnosticWarn = "italic", LspInlayHint = "italic"}
 local cleared_bg_groups = {"Normal", "NormalFloat", "CursorLine", "Pmenu", "StatusLine"}
 local function compute_hl_groups()
   local hl_with_opts

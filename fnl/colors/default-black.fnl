@@ -12,11 +12,11 @@
 
 (local flags {:Todo :bold
               :Comment :italic
-              :DiagnosticVirtualTextError [:bold :italic]
-              :DiagnosticVirtualTextHint :italic
-              :DiagnosticVirtualTextInfo :italic
-              :DiagnosticVirtualTextOk :italic
-              :DiagnosticVirtualTextWarn :italic
+              :DiagnosticError [:bold :italic]
+              :DiagnosticHint :italic
+              :DiagnosticInfo :italic
+              :DiagnosticOk :italic
+              :DiagnosticWarn :italic
               :LspInlayHint :italic})
 
 (local cleared-bg-groups [:Normal :NormalFloat :CursorLine :Pmenu :StatusLine])

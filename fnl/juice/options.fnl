@@ -62,7 +62,7 @@
 
 (comment "---- COMPLETION ----")
 (local completion {:autocomplete true
-                   :autocompletedelay 500
+                   :autocompletedelay 800
                    ; remove imports, add spellchecker to completion sources
                    :complete ["." :o :w :b :u :t :kspell]
                    :completeopt [:menuone :popup :fuzzy :noselect :preview]

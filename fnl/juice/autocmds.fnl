@@ -8,8 +8,8 @@
           (vim.api.nvim_create_autocmd :TextYankPost
                                        {:group :highlight-group
                                         :pattern "*"
-                                        :callback #(vim.hl.on_yank {:timeout 200
-                                                                    :on_visual false})})
+                                        :callback #(vim.hl.hl_op {:timeout 200
+                                                                  :on_visual false})})
           (comment "highlight TODO, FIXME and Note: keywords")
           (vim.api.nvim_create_autocmd [:WinEnter :VimEnter]
                                        {:group :highlight-group
