@@ -7,7 +7,7 @@ local gitsigns = autoload("gitsigns")
 local util = autoload("juice.util")
 local function set_file_status_global_var_21()
   local path = vim.fn.expand("%:p")
-  local git_cmd = ("git file-status " .. path .. " | tr -d ' \\n'")
+  local git_cmd = ("git status -s \"" .. path .. "\" 2>/dev/null | cut -c1-2 | tr -d ' \\n'")
   local case_2_, case_3_ = vim.fn.system(git_cmd)
   if (nil ~= case_2_) then
     local status = case_2_

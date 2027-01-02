@@ -8,7 +8,7 @@
 (fn set-file-status-global-var! []
   "Updates the git flag(s) of the current file inside g:gitfile"
   (let [path (vim.fn.expand "%:p")
-        git-cmd (.. "git file-status " path " | tr -d ' \\n'")]
+        git-cmd (.. "git status -s \"" path "\" 2>/dev/null | cut -c1-2 | tr -d ' \\n'")]
     (case (vim.fn.system git-cmd)
       status (set vim.g.git_file_status status)
       (nil err-msg)
